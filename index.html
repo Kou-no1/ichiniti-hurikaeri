@@ -219,6 +219,8 @@ body[data-output="form2"] .sheet { display:none; }
   body[data-output="student"].print-blocked .print-block-message { display: block; padding: 15mm; font-size: 14pt; line-height: 1.9; }
 }
 </style>
+  <link rel="stylesheet" href="https://manabitane.jp/portal/share.css">
+  <script defer src="https://manabitane.jp/portal/share.js"></script>
 </head>
 <body>
 <header class="topbar no-print">
@@ -311,6 +313,8 @@ body[data-output="form2"] .sheet { display:none; }
     <p class="print-note no-print">印刷設定：A4／縦／倍率100%／ヘッダーとフッターなし。<br>上の「児童用／様式2」で出力を切り替えられます。</p>
   </section>
 </main>
+  <div style="text-align: center;"><button type="button" class="mb-share" data-share-url="https://manabitane.jp/ichiniti-hurikaeri/" data-share-title="一日のふりかえり｜シート作成" data-share-kind="material" style="margin: 0.75rem;" hidden>この教材を共有</button></div>
+
 <div class="print-block-message"><strong>シートを印刷する前に確認してください。</strong><p>文字が枠に入りきらない箇所があります。印刷をキャンセルして、アプリのお知らせに表示された入力欄を短くしてください。</p></div>
 <dialog id="pdfDialog" aria-labelledby="pdfTitle"><h2 id="pdfTitle">PDFで保存する</h2><p>次の印刷画面で、送信先またはプリンターを<strong>「PDFに保存」</strong>に切り替えてください。</p><p>A4・縦・倍率100%にして、<br>ヘッダーとフッターをオフにします。</p><div class="dialog-actions"><button type="button" id="pdfCancel">戻る</button><button type="button" id="pdfContinue" class="primary">印刷画面へ</button></div></dialog>
 <div id="toast" class="toast no-print" role="status" hidden></div>
